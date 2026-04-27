@@ -1,0 +1,8 @@
+[
+  { "id": 1, "nome": "Yoga", "istruttore": "Laura Bianchi", "giorno": "Lunedì", "ora": "09:00", "posti": 15, "prenotati": 10, "stato": "attivo" },
+  { "id": 2, "nome": "Pilates", "istruttore": "Marco Rossi", "giorno": "Martedì", "ora": "11:00", "posti": 12, "prenotati": 12, "stato": "completo" },
+  { "id": 3, "nome": "Spinning", "istruttore": "Gianna Verdi", "giorno": "Mercoledì", "ora": "18:00", "posti": 20, "prenotati": 5, "stato": "attivo" },
+  { "id": 4, "nome": "Zumba", "istruttore": "Sofia Neri", "giorno": "Giovedì", "ora": "19:00", "posti": 25, "prenotati": 18, "stato": "attivo" },
+  { "id": 5, "nome": "CrossFit", "istruttore": "Luca Conti", "giorno": "Venerdì", "ora": "07:00", "posti": 10, "prenotati": 3, "stato": "attivo" },
+  { "id": 6, "nome": "Nuoto", "istruttore": "Anna Ricci", "giorno": "Sabato", "ora": "10:00", "posti": 8, "prenotati": 8, "stato": "completo" }
+]

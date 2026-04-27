@@ -1,0 +1,37 @@
+[
+  {
+    "id": 2,
+    "nome": "Tapis Roulant #2",
+    "tipo": "Cardio",
+    "stato": "guasto",
+    "ultimaRevisione": "2025-01-15"
+  },
+  {
+    "id": 3,
+    "nome": "Cyclette #1",
+    "tipo": "Cardio",
+    "stato": "funzionante",
+    "ultimaRevisione": "2025-04-01"
+  },
+  {
+    "id": 4,
+    "nome": "Panca pesi",
+    "tipo": "Pesi",
+    "stato": "funzionante",
+    "ultimaRevisione": "2025-02-20"
+  },
+  {
+    "id": 5,
+    "nome": "Leg Press",
+    "tipo": "Pesi",
+    "stato": "manutenzione",
+    "ultimaRevisione": "2025-03-28"
+  },
+  {
+    "id": 6,
+    "nome": "Vogatore",
+    "tipo": "Cardio",
+    "stato": "funzionante",
+    "ultimaRevisione": "2025-04-05"
+  }
+]

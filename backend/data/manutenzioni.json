@@ -1,0 +1,5 @@
+[
+  { "id": 1, "attrezzaturaId": 2, "attrezzaturaNome": "Tapis Roulant #2", "tipo": "Riparazione", "tecnico": "Mario Belli", "data": "2025-05-10", "note": "Motore da sostituire", "stato": "in attesa" },
+  { "id": 2, "attrezzaturaId": 5, "attrezzaturaNome": "Leg Press", "tipo": "Revisione", "tecnico": "Carlo Esposito", "data": "2025-05-08", "note": "Controllo cavi e pulegge", "stato": "completata" },
+  { "id": 3, "attrezzaturaId": 1, "attrezzaturaNome": "Tapis Roulant #1", "tipo": "Revisione", "tecnico": "Mario Belli", "data": "2025-06-01", "note": "Revisione periodica", "stato": "programmata" }
+]
